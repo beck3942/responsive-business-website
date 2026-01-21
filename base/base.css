@@ -1,0 +1,26 @@
+:root {
+  --accent: #f84646;
+  --font-favour: "Manrope", sans-serif;
+  --font-text: "Inter", sans-serif;
+}
+.title-1 {
+ font-family: var(--font-favour);
+ font-weight: 800;
+ font-size: 64px;
+ line-height: 128%;
+ color: #000;
+}
+.title-2 {
+  font-family: var(--font-favour);
+  font-weight: 700;
+font-size: 64px;
+line-height: 119%;
+color: #2e2e2e;
+
+}
+.btn:hover {
+  cursor: pointer;
+  background-color: #f46e6e;
+}
+
+

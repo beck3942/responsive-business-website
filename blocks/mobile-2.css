@@ -1,0 +1,37 @@
+.referans-img2 {
+    margin-top: 50px;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    align-items: center;
+}
+.img-row {
+    display: grid;
+    grid-template-columns: (2fr 1fr);
+    gap: 24px;
+}
+.img-container {
+    width: 170px;
+    height: 96px;
+    border-radius: 16px;
+    background-color: #fff;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+
+}
+
+@media (max-width: 600px) {
+    .aipad-size {
+        display: none;
+    }
+    .mobile-size {
+        display: block;
+    }
+}
+@media (max-width: 520px) {
+    .section-referans{
+        margin-top: 200px;
+    }
+}

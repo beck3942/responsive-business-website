@@ -1,0 +1,47 @@
+.referans-img2 {
+  margin-top: 50px;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  align-items: center;
+}
+.img-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+.img-container {
+  width: 170px;
+  height: 96px;
+  border-radius: 16px;
+  background-color: #fff;
+  display: grid;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 450px) {
+  .mini-mobile {
+    display: block;
+  }
+  .title-2 {
+    font-family: var(--font-favour);
+    font-weight: 800;
+    font-size: 36px;
+    line-height: 133%;
+    text-align: center;
+    color: #18191f;
+  }
+  .header-container p {
+    font-family: var(--font-text);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 178%;
+    text-align: center;
+    color: #18191f;
+  }
+  .mobile-size {
+    display: none;
+  }
+}
